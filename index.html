@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Portfolio -  My Portfolio </title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <header>
+        <h1>TAKSHIL KHURANA</h1>
+        <p> (Python Developer) </p>
+    </header>
+
+    <section>
+        <h2>About Me</h2>
+        <p>Elevate Labs drives innovation through backend development, leveraging Django and Flask to optimize application performance and scalability. The team implemented RESTful APIs and automated deployment workflows, streamlining processes and improving efficiency.  
+
+Currently pursuing a Bachelor's in Computer Applications at Sri Guru Tegh Bahadur Institute of Management and Information Technology. Focused on developing technical expertise in web scraping, HTTP requests, and content creation, with a passion for simplifying complex AI/ML concepts into accessible resources.</p>
+    </section>
+
+    <section>
+        <h2>Projects</h2>
+         <ul>
+            <li><a href="https://github.com/takshil-khurana/FRAUD-DETECTION-MODEL-USING-PYTHON" target="_blank">Project 1 -FRAUD-DETECTION-MODEL-USING-PYTHON</a></li>
+            <li><a href="https://github.com/takshil-khurana/-Web-Scraper-for-News-Headlines" target="_blank">Project 2 - Web-Scraper-for-News-Headlines</a></li>
+            <li><a href="https://github.com/takshil-khurana/-Basic-2FA-system-using-MySQL-only." target="_blank">Project 3 -Basic-2FA-system-using-MySQL-only</a></li>
+        </ul>
+    </section>
+
+    <footer>
+        <a href="{{ url_for('contact') }}">Contact Me</a>
+    </footer>
+</body>
+</html>
